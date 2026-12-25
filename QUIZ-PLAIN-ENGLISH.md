@@ -18,3 +18,6 @@ Questions shuffled, end shows percent and grade.
 
 ## Step 6
 Pick A B C or D instead of typing full answer.
+
+## Step 7
+Best score saved, try beat it next time.

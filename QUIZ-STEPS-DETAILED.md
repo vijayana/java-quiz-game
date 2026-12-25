@@ -1,5 +1,5 @@
 # Quiz Steps Detailed
-## Status: IN PROGRESS
+## Status: COMPLETED
 
 ## Step 1 - Variables
 - What: String question/answer, int score/total
@@ -29,3 +29,9 @@
 - What: String... options varargs, show() A-D, char letter++
 - Learned: varargs, ternary grade chain
 - Result: PASS
+
+## Step 7 - High Score
+- What: highscore.txt name,score, load before, save if score > highScore
+- Learned: Integer.parseInt, compare before overwrite
+- Result: PASS
+## Status: COMPLETED
