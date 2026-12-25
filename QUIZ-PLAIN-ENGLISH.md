@@ -15,3 +15,6 @@ Each question is one object that checks your answer.
 
 ## Step 5
 Questions shuffled, end shows percent and grade.
+
+## Step 6
+Pick A B C or D instead of typing full answer.

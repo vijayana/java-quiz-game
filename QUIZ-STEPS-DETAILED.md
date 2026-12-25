@@ -24,3 +24,8 @@
 - What: Collections.shuffle, percent = score*100/size, grade if else chain
 - Learned: order random every run, int percent
 - Result: PASS
+
+## Step 6 - Multiple Choice
+- What: String... options varargs, show() A-D, char letter++
+- Learned: varargs, ternary grade chain
+- Result: PASS
