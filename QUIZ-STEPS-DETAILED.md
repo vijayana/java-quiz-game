@@ -14,3 +14,8 @@
 - What: String[] questions/answers, for loop, questions.length
 - Learned: parallel arrays, index i matches question to answer
 - Result: PASS
+
+## Step 4 - OOP
+- What: Question.java, check() method returns boolean, ArrayList<Question>
+- Learned: object knows how to check itself
+- Result: PASS

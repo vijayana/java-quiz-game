@@ -9,3 +9,6 @@ You type answer, quiz says correct or wrong.
 
 ## Step 3
 Five questions one by one, final score at end.
+
+## Step 4
+Each question is one object that checks your answer.
