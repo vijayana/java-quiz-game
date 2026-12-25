@@ -12,3 +12,6 @@ Five questions one by one, final score at end.
 
 ## Step 4
 Each question is one object that checks your answer.
+
+## Step 5
+Questions shuffled, end shows percent and grade.

@@ -19,3 +19,8 @@
 - What: Question.java, check() method returns boolean, ArrayList<Question>
 - Learned: object knows how to check itself
 - Result: PASS
+
+## Step 5 - Shuffle Grade
+- What: Collections.shuffle, percent = score*100/size, grade if else chain
+- Learned: order random every run, int percent
+- Result: PASS
