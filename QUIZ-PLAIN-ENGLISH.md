@@ -6,3 +6,6 @@ One question, answer shown, score zero.
 
 ## Step 2
 You type answer, quiz says correct or wrong.
+
+## Step 3
+Five questions one by one, final score at end.
